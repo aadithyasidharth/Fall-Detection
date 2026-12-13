@@ -1,0 +1,32 @@
+{
+  "model": "Random forest 10x d6",
+  "augmented": "yes",
+  "real_falls": "8/8",
+  "soft k=0.6": "8/8",
+  "soft k=0.4": "7/8",
+  "soft k=0.25": "0/8",
+  "fa_by_activity": {
+    "fall": 2,
+    "sit": 1,
+    "still": 0,
+    "walking": 0
+  },
+  "size (nodes/weights)": 168,
+  "tree_nodes": 168,
+  "features": [
+    "sma",
+    "acc_max",
+    "acc_min",
+    "acc_std",
+    "jerk_max",
+    "gyro_max",
+    "fft_dom_freq",
+    "fft_peak",
+    "tilt_change",
+    "post_std"
+  ],
+  "non_fall_minutes": 4.0,
+  "note": "leave-one-recording-out on real data; soft k = synthetic attenuated falls; 2 of the 3 false windows are in the stumble just before an impact, so the event-level count is 1 (hard sit-down)",
+  "false_alarm_windows": 3,
+  "false_alarm_events_with_cooldown": 1
+}

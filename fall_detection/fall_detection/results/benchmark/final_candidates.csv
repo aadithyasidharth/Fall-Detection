@@ -1,0 +1,9 @@
+model,augmented,real_falls,false_alarms,soft k=0.6,soft k=0.4,soft k=0.25,fa_by_activity,size (nodes/weights)
+Decision tree d5,no,7/8,0,3/8,0/8,0/8,"{'fall': 0, 'sit': 0, 'still': 0, 'walking': 0}",7
+Decision tree d5,yes,8/8,5,8/8,7/8,1/8,"{'fall': 2, 'sit': 1, 'still': 0, 'walking': 2}",17
+Random forest 10x d6,no,8/8,0,1/8,0/8,0/8,"{'fall': 0, 'sit': 0, 'still': 0, 'walking': 0}",52
+Random forest 10x d6,yes,8/8,3,8/8,7/8,0/8,"{'fall': 2, 'sit': 1, 'still': 0, 'walking': 0}",168
+Random forest 20x d8,no,8/8,0,3/8,0/8,0/8,"{'fall': 0, 'sit': 0, 'still': 0, 'walking': 0}",92
+Random forest 20x d8,yes,8/8,3,8/8,7/8,3/8,"{'fall': 2, 'sit': 1, 'still': 0, 'walking': 0}",336
+Logistic regression,no,8/8,0,6/8,0/8,0/8,"{'fall': 0, 'sit': 0, 'still': 0, 'walking': 0}",11
+Logistic regression,yes,8/8,7,8/8,7/8,7/8,"{'fall': 3, 'sit': 2, 'still': 0, 'walking': 2}",11

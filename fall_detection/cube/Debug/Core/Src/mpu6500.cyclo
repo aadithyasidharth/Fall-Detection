@@ -1,0 +1,8 @@
+../Core/Src/mpu6500.c:24:12:wr	2
+../Core/Src/mpu6500.c:29:5:mpu6500_init	12
+../Core/Src/mpu6500.c:50:6:mpu6500_trigger	2
+../Core/Src/mpu6500.c:58:6:HAL_I2C_MemRxCpltCallback	3
+../Core/Src/mpu6500.c:73:6:HAL_I2C_ErrorCallback	2
+../Core/Src/mpu6500.c:78:5:mpu6500_pop	2
+../Core/Src/mpu6500.c:86:6:mpu6500_convert	1
+../Core/Src/mpu6500.c:96:10:mpu6500_overruns	1

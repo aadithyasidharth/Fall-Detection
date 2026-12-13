@@ -1,0 +1,8 @@
+../Core/Src/app.c:22:13:outputs	16	static
+../Core/Src/app.c:28:13:uart_msg	16	static
+../Core/Src/app.c:34:6:HAL_TIM_PeriodElapsedCallback	16	static
+../Core/Src/app.c:40:13:cycle_counter_init	4	static
+../Core/Src/app.c:47:13:print_window	184	static
+../Core/Src/app.c:60:6:app_init	56	static
+../Core/Src/app.c:86:16:button_pressed_event	24	static
+../Core/Src/app.c:97:6:app_loop	64	static

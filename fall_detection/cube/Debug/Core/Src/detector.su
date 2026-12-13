@@ -1,0 +1,15 @@
+../Core/Inc/fall_model.h:18:12:fall_tree_0	16	static
+../Core/Inc/fall_model.h:62:12:fall_tree_1	16	static
+../Core/Inc/fall_model.h:106:12:fall_tree_2	16	static
+../Core/Inc/fall_model.h:142:12:fall_tree_3	16	static
+../Core/Inc/fall_model.h:174:12:fall_tree_4	16	static
+../Core/Inc/fall_model.h:202:12:fall_tree_5	16	static
+../Core/Inc/fall_model.h:230:12:fall_tree_6	16	static
+../Core/Inc/fall_model.h:266:12:fall_tree_7	16	static
+../Core/Inc/fall_model.h:310:12:fall_tree_8	16	static
+../Core/Inc/fall_model.h:350:12:fall_tree_9	16	static
+../Core/Inc/fall_model.h:375:19:fall_predict	24	static
+../Core/Src/detector.c:15:6:detector_init	8	static
+../Core/Src/detector.c:23:5:detector_push	32	static
+../Core/Src/detector.c:39:10:detector_windows_done	4	static
+../Core/Src/detector.c:40:14:detector_last_features	4	static
